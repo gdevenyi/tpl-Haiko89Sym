@@ -1,0 +1,6 @@
+{
+  "Description": "Binary brain mask of the Haiko89 symmetric adult baboon template (unscaled uint8, converted from upstream float32 {0, 1} volume).",
+  "SourceFile": "derivatives/atlas/sub-Haiko89/ses-Adult/anat/sub-Haiko89_ses-Adult_desc-symmetric_label-BM_probseg.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/atlas/sub-Haiko89/ses-Adult/anat/sub-Haiko89_ses-Adult_desc-symmetric_label-BM_probseg.nii.gz",
+  "SourceSHA256": "2ebb55b4ff8d9e2a4b7a4beafb80c1c9fd2c2a2393777fb48916652e8fc8c1a4"
+}

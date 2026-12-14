@@ -1,0 +1,6 @@
+{
+  "Description": "Haiko89 symmetric adult baboon WM tissue probability map (0.6 mm isotropic, values in [0, 1]).",
+  "SourceFile": "derivatives/atlas/sub-Haiko89/ses-Adult/anat/sub-Haiko89_ses-Adult_desc-symmetric_label-WM_probseg.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/atlas/sub-Haiko89/ses-Adult/anat/sub-Haiko89_ses-Adult_desc-symmetric_label-WM_probseg.nii.gz",
+  "SourceSHA256": "6f2242e962a3888c2d961703f4f51acd73ad291db3c03b103b4e6d067f057409"
+}

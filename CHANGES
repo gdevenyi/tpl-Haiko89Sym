@@ -1,0 +1,6 @@
+1.0.0 2026-12-14
+  - Initial TemplateFlow 2.0.0 curation of the Haiko89 symmetric adult baboon template
+    (0.6 mm isotropic) from OpenNeuro ds005424 v1.0.1 (CC0-1.0).
+  - Stored T1w as scaled int16 (exact 0.0 preserved), binary brain mask as unscaled
+    uint8, and CSF/GM/WM tissue probability maps as float32 in [0, 1].
+  - Added BIDS 1.11 / TemplateFlow 2.0.0 metadata, sidecars, LICENSE, and README.md.

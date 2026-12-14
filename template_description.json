@@ -1,0 +1,44 @@
+{
+  "Identifier": "Haiko89Sym",
+  "Name": "Haiko89 Symmetric Adult Baboon Brain Template",
+  "Description": "Symmetric 0.6 mm isotropic T1-weighted MRI template, brain mask, and CSF/GM/WM probability maps built from 89 adult olive baboons (Papio anubis).",
+  "Authors": [
+    "Love SA",
+    "Marié D",
+    "Roth M",
+    "Lacoste R",
+    "Nazarian B",
+    "Bertello A",
+    "Coulon O",
+    "Anton JL",
+    "Meguerditchian A"
+  ],
+  "License": "CC0-1.0",
+  "Species": "Papio anubis",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2016.03.018",
+    "https://doi.org/10.18112/openneuro.ds005424.v1.0.1"
+  ],
+  "HowToAcknowledge": "Please cite Love et al. (2016), NeuroImage 132:526-533 (https://doi.org/10.1016/j.neuroimage.2016.03.018) and OpenNeuro ds005424 (https://doi.org/10.18112/openneuro.ds005424.v1.0.1).",
+  "BIDSVersion": "1.11.0",
+  "TemplateFlowVersion": "2.0.0",
+  "res": {
+    "1": {
+      "zooms": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "shape": [
+        180,
+        180,
+        180
+      ],
+      "origin": [
+        -54.0,
+        -64.800003,
+        -54.599998
+      ]
+    }
+  }
+}

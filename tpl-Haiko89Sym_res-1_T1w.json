@@ -1,0 +1,7 @@
+{
+  "Description": "Haiko89 symmetric adult olive baboon (Papio anubis) T1-weighted MRI template averaged from 89 individuals (0.6 mm isotropic).",
+  "SourceFile": "derivatives/template/sub-Haiko89/ses-Adult/anat/sub-Haiko89_ses-Adult_desc-symmetric_T1w.nii.gz",
+  "SourceURL": "https://s3.amazonaws.com/openneuro.org/ds005424/derivatives/template/sub-Haiko89/ses-Adult/anat/sub-Haiko89_ses-Adult_desc-symmetric_T1w.nii.gz",
+  "SourceSHA256": "7c319562f9d48627a2aa76d0bb02ce4f5d6fccc6f7bee51b771b80786d57d581",
+  "SkullStripped": false
+}
